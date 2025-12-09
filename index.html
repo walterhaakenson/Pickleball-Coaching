@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pickleball Coaching | Northport, AL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #9d1535 0%, #c41e3a 100%);
+            color: white;
+            padding: 100px 20px 80px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            opacity: 0.95;
+        }
+
+        .hero .credentials {
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #9d1535;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 70px 20px;
+        }
+
+        h2 {
+            font-size: 2.3rem;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #1a1a1a;
+        }
+
+        .about {
+            background: #f8f8f8;
+        }
+
+        .about-content {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.15rem;
+            line-height: 1.8;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+        }
+
+        .about-highlights {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .highlight {
+            flex: 1;
+            min-width: 200px;
+            padding: 25px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .highlight h3 {
+            color: #9d1535;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 35px 25px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            border-color: #9d1535;
+        }
+
+        .pricing-card.featured {
+            border-color: #9d1535;
+            border-width: 3px;
+            position: relative;
+        }
+
+        .pricing-card.featured::before {
+            content: "MOST POPULAR";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #9d1535;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .pricing-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #9d1535;
+            margin: 20px 0;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .pricing-details {
+            list-style: none;
+            margin: 25px 0;
+            text-align: left;
+        }
+
+        .pricing-details li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .pricing-details li:last-child {
+            border-bottom: none;
+        }
+
+        .secondary-button {
+            display: inline-block;
+            background: #9d1535;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+            margin-top: 15px;
+        }
+
+        .secondary-button:hover {
+            background: #7d1129;
+        }
+
+        .packages {
+            background: #f8f8f8;
+        }
+
+        .package-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .package-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .package-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #9d1535;
+        }
+
+        .package-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin: 15px 0;
+        }
+
+        .savings {
+            color: #27ae60;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .location {
+            text-align: center;
+        }
+
+        .location-info {
+            max-width: 600px;
+            margin: 30px auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+        }
+
+        .contact {
+            background: #9d1535;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: white;
+        }
+
+        .contact-info {
+            font-size: 1.3rem;
+            margin: 30px 0;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 2px solid white;
+        }
+
+        .social-links {
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1rem;
+            transition: opacity 0.2s;
+        }
+
+        .social-links a:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .about-highlights {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <h1>Level Up Your Pickleball Game</h1>
+            <p class="subtitle">Professional Coaching at Northport Pickleball Courts</p>
+            <p class="credentials">University of Alabama Pickleball Team Member | Youth Tennis Coach</p>
+            <a href="#contact" class="cta-button">Book Your First Lesson</a>
+        </div>
+    </div>
+
+    <section class="about">
+        <div class="container">
+            <h2>Why Train With Me?</h2>
+            <div class="about-content">
+                <p>I'm a competitive player on the University of Alabama pickleball team with a year of experience coaching youth tennis. I help beginners and intermediate players actually understand the game, improve fast, and feel confident in open play.</p>
+                <p>Whether you're picking up a paddle for the first time or looking to refine your strategy, I'll meet you where you are and get you where you want to go.</p>
+            </div>
+            <div class="about-highlights">
+                <div class="highlight">
+                    <h3>🏆 Competitive Experience</h3>
+                    <p>Active UA Pickleball Team member with tournament experience</p>
+                </div>
+                <div class="highlight">
+                    <h3>👨‍🏫 Proven Coach</h3>
+                    <p>1 year coaching youth tennis—I know how to teach, not just play</p>
+                </div>
+                <div class="highlight">
+                    <h3>📍 Local & Accessible</h3>
+                    <p>Training at Northport courts—convenient for the whole community</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2>Coaching Options</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Private Lessons</h3>
+                    <div class="price">$50<span>/hour</span></div>
+                    <ul class="pricing-details">
+                        <li>One-on-one personalized coaching</li>
+                        <li>Custom drills for your skill level</li>
+                        <li>Video analysis available</li>
+                        <li>Flexible scheduling</li>
+                    </ul>
+                    <a href="#contact" class="secondary-button">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3>Semi-Private</h3>
+                    <div class="price">$35<span>/person</span></div>
+                    <ul class="pricing-details">
+                        <li>2-4 people per session</li>
+                        <li>Great for friends or couples</li>
+                        <li>More reps, lower cost</li>
+                        <li>Fun, social atmosphere</li>
+                    </ul>
+                    <a href="#contact" class="secondary-button">Book Group Lesson</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Monthly Clinic</h3>
+                    <div class="price">$25<span>/session</span></div>
+                    <ul class="pricing-details">
+                        <li>90-minute group clinic</li>
+                        <li>6-8 players max</li>
+                        <li>Perfect intro to coaching</li>
+                        <li>Focus on fundamentals</li>
+                    </ul>
+                    <a href="#contact" class="secondary-button">Join Next Clinic</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages">
+        <div class="container">
+            <h2>Lesson Packages</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem;">Save money and commit to your improvement</p>
+            <div class="package-grid">
+                <div class="package-card">
+                    <h3>5-Lesson Package</h3>
+                    <div class="package-price">$225</div>
+                    <p class="savings">Save 10% ($45/lesson)</p>
+                </div>
+                <div class="package-card">
+                    <h3>10-Lesson Package</h3>
+                    <div class="package-price">$425</div>
+                    <p class="savings">Save 15% ($42.50/lesson)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location">
+        <div class="container">
+            <h2>Where We Train</h2>
+            <div class="location-info">
+                <p><strong>Northport Pickleball Courts</strong><br>
+                North Tuscaloosa, AL</p>
+                <p>Public courts with great facilities—easy parking and convenient for the whole Tuscaloosa area. I schedule lessons during off-peak times to ensure we get quality court time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Ready to Improve Your Game?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 25px;">Let's get you on the court and playing with confidence</p>
+            <div class="contact-info">
+                <p>📧 <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+                <p>💬 <strong>Text or Venmo:</strong> (555) 123-4567</p>
+            </div>
+            <div class="social-links">
+                <a href="https://instagram.com/yourhandle" target="_blank">📷 Instagram</a>
+                <a href="https://facebook.com/yourprofile" target="_blank">👥 Facebook</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Northport Pickleball Coaching. All rights reserved.</p>
+    </footer>
+</body>
+</html>
